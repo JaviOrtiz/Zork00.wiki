@@ -1,4 +1,4 @@
-#Welcome to the Zork00 wiki!
+![MAP](http://prntscr.com/a69t8f)#Welcome to the Zork00 wiki!
 
 ##World and Main Character
 You're a prisoner named Jack trying to escape from the cell and get the desired
